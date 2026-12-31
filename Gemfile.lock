@@ -30,7 +30,7 @@ GEM
       prism (~> 1.5)
     minitest-hooks (1.5.4)
       minitest (> 5.3)
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     nokogiri (1.19.5)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
@@ -77,7 +77,7 @@ GEM
     psych (5.5.0)
       date
       stringio
-    puma (8.0.2)
+    puma (8.0.4)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
